@@ -1,0 +1,3 @@
+C:/Users/panko/OneDrive/Рабочий стол/correct_labs/6 — копия/build/_deps/googletest-subbuild/CMakeFiles/googletest-populate.dir
+C:/Users/panko/OneDrive/Рабочий стол/correct_labs/6 — копия/build/_deps/googletest-subbuild/CMakeFiles/edit_cache.dir
+C:/Users/panko/OneDrive/Рабочий стол/correct_labs/6 — копия/build/_deps/googletest-subbuild/CMakeFiles/rebuild_cache.dir
